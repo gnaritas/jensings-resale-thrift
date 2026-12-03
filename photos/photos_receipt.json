@@ -1,0 +1,55 @@
+{
+ "slug": "jensings-resale-thrift",
+ "biz": "Jensing's Resale & Thrift",
+ "matched_name": "Jensing\u2019s Resale & Thrift",
+ "matched_addr": "813 E Methvin St Suite B, Longview, TX 75601",
+ "fid": "0x86363901517687f1:0x5e672605d475654d",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:17:02-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 64298,
+   "w": 900,
+   "h": 675,
+   "sha256": "2f62d73b639b5dca"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 67746,
+   "w": 900,
+   "h": 675,
+   "sha256": "e9247642a1f5ef21"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 190858,
+   "w": 900,
+   "h": 675,
+   "sha256": "adf5b0ef5570e24c"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 140971,
+   "w": 900,
+   "h": 675,
+   "sha256": "fc989e1963422bad"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 91523,
+   "w": 900,
+   "h": 675,
+   "sha256": "010b24629cfce11c"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 133573,
+   "w": 900,
+   "h": 675,
+   "sha256": "fa842796f9c0266b"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
